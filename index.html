@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BODMAS Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎮 Learn BODMAS</h1>
+
+<div class="container">
+
+    <p id="progress"></p>
+
+    <h2 id="question">Loading...</h2>
+
+    <p id="instruction">Choose which operation to solve first:</p>
+
+    <div class="buttons">
+        <button onclick="checkAnswer('+')">➕ Addition</button>
+        <button onclick="checkAnswer('-')">➖ Subtraction</button>
+        <button onclick="checkAnswer('*')">✖ Multiplication</button>
+        <button onclick="checkAnswer('/')">➗ Division</button>
+    </div>
+
+    <p id="result"></p>
+
+    <button id="restartBtn" onclick="restartGame()">🔄 Restart</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
